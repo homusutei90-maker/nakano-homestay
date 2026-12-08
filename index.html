@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Baan Thai Nakano Homestay | Stay in Mae Rim, Chiang Mai</title>
+  <title>Baan Thai Nakano Homestay | Dog-friendly stays in Mae Rim, Chiang Mai</title>
   <meta name="description" content="Pet-friendly homestay in Mae Rim, Chiang Mai, with garden cabins, Thai wooden house rooms, dining, karaoke, billiards and table tennis.">
   <meta name="theme-color" content="#f7f4eb">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Baan Thai Nakano Homestay · Mae Rim, Chiang Mai">
+  <meta property="og:title" content="Baan Thai Nakano Homestay · A garden stay with your dog in Mae Rim">
   <meta property="og:description" content="Pet-friendly garden stays in Mae Rim. Come by for a meal, a game of table tennis or an evening of karaoke and billiards.">
   <meta property="og:image" content="https://nakano-homestay.netlify.app/images/property/garden-1024.webp">
   <meta property="og:url" content="https://nakano-homestay.netlify.app/">
@@ -57,8 +57,17 @@
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="kicker" data-t="heroLocation">Huai Sai · Mae Rim · Chiang Mai</p>
-          <h1 data-t="heroTitle">A garden stay in Mae Rim</h1>
-          <a id="pet-stay-note" class="btn hero-pet-link" href="#pets" data-t="heroPetStay">You can stay with your pet</a>
+          <h1 data-t="heroTitle">A garden stay with your dog</h1>
+          <a id="pet-stay-note" class="hero-pet-link" href="#pets">
+            <span class="hero-dog-art" aria-hidden="true">
+              <img src="images/illustrations/garden-dog.png" width="264" height="264" alt="" decoding="async">
+            </span>
+            <span class="hero-pet-copy">
+              <strong data-t="heroPetStay">Pets welcome</strong>
+              <span data-t="residentDog">A dog lives here at the homestay, too.</span>
+            </span>
+            <span class="pet-arrow" aria-hidden="true">↓</span>
+          </a>
           <p class="lead" data-t="heroIntro">Stay in a garden cabin or a traditional Thai wooden house. Stop by for a meal, a coffee or a game of billiards.</p>
           <div class="actions hero-actions">
             <a class="btn" href="#booking" data-service="stay"><span data-t="checkRooms">Ask about rooms</span><span aria-hidden="true">↗</span></a>
@@ -121,6 +130,13 @@
             </div>
           </article>
         </div>
+        <section class="pet-note" id="pets" aria-labelledby="pet-heading">
+          <div>
+            <h3 id="pet-heading"><span class="pet-paws" aria-hidden="true">🐾</span><span data-t="petsWelcome">Staying with your pet</span></h3>
+            <p data-t="petsInfo">Tell us your dates and what kind of pet you’re bringing. We’ll help you choose a room and let you know where you can spend time together.</p>
+          </div>
+          <a class="text-link" href="#booking" data-service="stay"><span data-t="askPetStay">Ask about a pet-friendly room</span><span aria-hidden="true">↗</span></a>
+        </section>
         <div class="stay-details" id="room-amenities">
           <div class="amenity-panel" id="facilities">
             <h3 data-t="amenitiesTitle">Room amenities & facilities</h3>
@@ -135,10 +151,6 @@
               <li data-t="aLaundry">Coin laundry on site</li>
             </ul>
             <p class="amenity-note" data-t="amenityNote">Ask about the bathroom and amenities for the room you choose.</p>
-            <div class="pet-note" id="pets">
-              <h4 data-t="petsWelcome">Pets welcome</h4>
-              <p data-t="petsInfo">You can bring your pet. Ask us about the rooms and areas you can use together.</p>
-            </div>
           </div>
           <div class="bath-panel">
             <img src="images/property/bathroom-tiled.webp" width="940" height="705" loading="lazy" decoding="async" alt="Tiled bathroom with a shower screen" data-t-alt="photoTiledBath">
